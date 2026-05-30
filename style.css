@@ -1,0 +1,204 @@
+
+body{
+    background-color: bisque;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.heder{
+    background-color: aliceblue;
+    height: 40px;
+    width: 900px;
+    border: 5px solid red;
+    border-radius: 25px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 20px auto;
+    color: rgb(30, 0, 255);
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.box{
+    
+    margin-left: 180;
+}
+
+
+.box ul li{
+    text-align: center;
+    list-style: none;
+    display: flex;
+    text-decoration: none;
+    box-sizing: content-box;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    height: 40px;
+    width: 190px;
+    background-color: azure;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+
+}
+
+.box ul li:hover{
+    background-color: black;
+    color: aliceblue;
+    transition: all 1s;
+
+}
+
+.box ul li ul {
+    display: none;
+    color: black;
+    text-align: center;
+    margin: 55px auto;
+
+}
+.box ul li:hover> ul{
+
+    display: block;
+    box-sizing: content-box;
+    justify-content: center;
+       margin: 556px auto;
+       position:-ms-page;
+       padding: 10px;}
+
+
+a{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(255, 0, 0);
+    color: aliceblue;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    position: absolute;
+    text-decoration: none;
+    top: 20px;
+    right: 20px;
+}
+
+ a{
+    color: aliceblue;
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+
+footer{
+    width: 100%;
+    position: absolute;
+    bottom: 0px;
+    background-color: rgb(27, 25, 25);
+    color: aliceblue;
+}
+
+.name{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: bold;
+    font-weight: 50px;
+    text-align: center;
+}
+.content p{
+    width: 480px;
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+    top: -10px;
+}
+.icon{
+    font-size: 50px;
+    position: relative;
+    top: -10px;
+    padding: 10px;
+    text-align: center;
+}
+.link{
+    height: 25px;
+    width: 100%;
+    background-color: black;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 0px;
+        width: 100%;
+        height: auto;
+    }
+
+    .heder {
+        width: 95%;
+        height: auto;
+        padding: 10px;
+        font-size: 25px;
+        height: auto;
+        padding: 10px;
+    }
+
+    a {
+        position: static;
+        margin-bottom: 10px ;
+    }
+
+    .box {
+        width: 40%;
+        margin-left: 0;
+    }
+
+    .box ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .box ul li {
+        float: none;
+        width: 90%;
+    }
+
+    .box ul li ul {
+        position: absolute;
+        margin: 0;
+        float: left;
+        
+        width: 40%;
+        margin: 10px auto;
+        background-color:none;
+    }
+
+    .box ul li:hover> ul {
+        margin: 10px aut;
+    }
+
+    footer {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .content p {
+        width: 90%;
+        font-size: 14px;
+    }
+}

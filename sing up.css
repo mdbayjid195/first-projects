@@ -1,0 +1,165 @@
+
+body{
+    background:linear-gradient(rgb(0, 0, 0),rgb(255, 98, 0));
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+    padding:0;
+    width: 100%;
+    height: 105vh;
+}
+
+.box1{
+    background:linear-gradient(rgba(0, 0, 0, 0.612), rgba(223, 120, 1, 0.836));
+    width: 310px;
+    height: 430px;
+
+    margin:80px auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   box-shadow: 4px 3px 9px 8px rgb(0, 0, 0);
+    border-radius: 15px;
+    overflow: hidden;
+    letter-spacing: 2px;
+    z-index: 1; 
+    Margin-top: 10px;
+    
+
+}
+h1{
+    text-transform: uppercase;
+    margin-top: 30px;
+    color: #fdfdfd;
+    box-shadow: 4px 3px 4px rgb(255, 0, 0);
+}
+.btn{
+    width: 250px;
+    height: 40px;
+    margin-top: 15px;
+    border-radius: 2px;
+    text-transform: uppercase;
+    background-color: rgb(31, 21, 23);
+    color: #fdfdfd;
+    font-weight: bold;
+    animation:1s linear infinite;
+    animation-delay: .25s;
+    letter-spacing: 2px;
+    border-color: rgb(255, 132, 0) ;
+    padding: 10px;
+    animation-range: calc(red);
+}
+.btn:hover{
+    background-color:rgb(255, 72, 0);
+    color: rgb(255, 255, 255);
+    transition: all 1s;
+    opacity:130px;
+    box-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),
+    0 0 25px rgb(255, 72, 0),0 0 50px rgb(255, 72, 0),
+    0 0 100px  rgb(255, 72, 0),0 0 200px rgb(255, 72, 0);
+}
+.b1{
+    text-transform: capitalize;
+    color: rgb(239, 237, 255);
+    margin-top: 10px;
+}
+.gml{
+    width: 240px;
+    height: 30px;
+    color: #fdfdfd;
+    border-radius: 10px;
+    background-color: rgb(31, 9, 9);
+}
+
+.gml:hover{
+    transition: all 2s;
+      box-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),
+    0 0 25px rgb(255, 72, 0),0 0 50px rgb(255, 72, 0),
+    0 0 100px  rgb(255, 72, 0),0 0 200px rgb(255, 72, 0);
+}
+.ps{color: #fdfdfd;
+    width: 240px;
+    height: 30px;
+    padding-top: 10px;
+    border-radius: 10px;
+    border-radius: -100%;
+     background-color: rgb(31, 9, 9);
+}
+
+
+.ps:hover{
+    transition: all 2s;
+      box-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),
+    0 0 25px rgb(255, 72, 0),0 0 50px rgb(255, 72, 0),
+    0 0 100px  rgb(255, 72, 0),0 0 200px rgb(255, 72, 0);
+}
+p{
+    color: #fdfdfd;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+p a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    color: rgb(17, 255, 0);
+    margin-top: 10px;
+     height: 80px;
+  
+    
+}
+.box ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.m1{
+    color: rgb(255, 255, 255);
+    margin-top: 30px;
+    padding:0;
+     text-transform: uppercase;
+     text-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),
+    0 0 25px rgb(255, 72, 0),0 0 50px rgb(255, 72, 0),
+    0 0 100px  rgb(255, 72, 0),0 0 200px rgb(255, 72, 0);
+}
+p a:hover{
+      box-shadow: 0 0 5px rgb(255, 72, 0), 0 0 12px rgb(255, 72, 0),
+    0 0 25px rgb(255, 72, 0),0 0 50px rgb(255, 72, 0),
+    0 0 100px  rgb(255, 72, 0),0 0 200px rgb(255, 72, 0);
+    transition: all 1s;
+    -color: coral;
+    border-radius: 10px;
+   
+    color: #fdfdfd;
+}
+.rain{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+.drop{
+    position: absolute;
+    bottom: 100%;
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(transparent,rgba(174,194,224,0.6));
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(120vh);
+    }
+}
