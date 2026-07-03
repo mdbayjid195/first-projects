@@ -69,8 +69,8 @@ body{
 
 
 a{
-    height: 40px;
-    width: 100px;
+    height: 30px;
+    width: 50px;
     background-color: rgb(255, 0, 0);
     color: aliceblue;
     border-radius: 10px;
@@ -79,7 +79,7 @@ a{
     position: absolute;
     text-decoration: none;
     top: 20px;
-    right: 20px;
+    right: 5px;
 }
 
  a{
@@ -146,7 +146,21 @@ footer{
     display: block;
 }
 
-
+.dark-mode-toggle {
+    height: 40px;
+    width: 20px;
+   
+    position: fixed;
+    top: 20px;
+    right: 60px;
+    padding: 10px 20px;
+   background-color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
 
 
 
